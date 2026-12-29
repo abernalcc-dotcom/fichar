@@ -1,0 +1,8 @@
+{
+  "name": "Reservados",
+  "short_name": "Reservados",
+  "display": "standalone",
+  "background_color": "#070B13",
+  "theme_color": "#070B13",
+  "icons": [{ "src": "apple-touch-icon.png", "sizes": "192x192", "type": "image/png" }]
+}
